@@ -1,0 +1,6 @@
+{
+  "id": "my.private.app",
+  "name": "My Private App",
+  "version": "1.0.0",
+  "main": "index.html"
+}
